@@ -101,8 +101,9 @@
       "date": "2026-11-29T11:45",
       "image": "2026-11-29/story-concours-rappel.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "17928632691441611",
+      "publie_le": "2026-11-29T11:46+01:00"
     }
   ]
 }
