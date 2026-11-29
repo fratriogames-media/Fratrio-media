@@ -1,0 +1,142 @@
+{
+  "semaine": "2026-S49",
+  "du": "2026-11-30",
+  "au": "2026-12-06",
+  "valide": true,
+  "publications": [
+    {
+      "id": "s49-01",
+      "type": "post",
+      "date": "2026-11-30T11:45",
+      "image": "2026-11-30/post-duel-retard-tete-en-lair.jpg",
+      "legende": "Le retardataire ou le tête en l'air : lequel t'insupporte le plus ? 😤\n\n1 ou 2, réponds en commentaire 👇 (et identifie celui à qui tu penses, on sait qu'il y en a un)\n\n#jeudesociete #jeudambiance #ideecadeau #noel #potes #soireejeux",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-02",
+      "type": "story",
+      "date": "2026-11-30T17:45",
+      "image": "2026-11-30/story-dernier-jour-lot.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-03",
+      "type": "story",
+      "date": "2026-12-01T11:45",
+      "image": "2026-12-01/story-avent-j1.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-04",
+      "type": "post",
+      "format": "carrousel",
+      "date": "2026-12-02T11:45",
+      "images": [
+        "2026-12-02/cadeau-01.jpg",
+        "2026-12-02/cadeau-02.jpg",
+        "2026-12-02/cadeau-03.jpg",
+        "2026-12-02/cadeau-04.jpg",
+        "2026-12-02/cadeau-05.jpg",
+        "2026-12-02/cadeau-06.jpg"
+      ],
+      "legende": "Le cadeau pour celui qui a déjà tout 🎁\n\nTa coloc, ton Secret Santa, ta belle-famille, ta bande de potes : glisse et identifie la personne à qui tu vas l'offrir 👇\n\n18,90 €, livraison offerte en point relais. Lien en bio.\n\n#jeudesociete #jeudambiance #ideecadeau #noel #secretsanta #cadeaudenoel",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-05",
+      "type": "story",
+      "date": "2026-12-02T17:45",
+      "image": "2026-12-02/story-avent-j2.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-06",
+      "type": "story",
+      "date": "2026-12-03T11:45",
+      "image": "2026-12-03/story-avent-j3.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-07",
+      "type": "post",
+      "date": "2026-12-03T17:45",
+      "image": "2026-12-03/post-tweet-test-amitie.jpg",
+      "legende": "Les vacances ensemble, c'est l'échauffement. 😅\n\nFaites un « Qui est le plus… ? » et on verra qui est encore là après la partie 👀\n\n#jeudesociete #jeudambiance #amitie #potes #soireejeux #ideecadeau",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-08",
+      "type": "post",
+      "date": "2026-12-04T11:45",
+      "image": "2026-12-04/post-rdv-weekend.jpg",
+      "legende": "Ce week-end, on sort les cartes 🎲\n\n📍 Samedi 5 décembre, l'après-midi : Espace Culturel Leclerc de Bayeux\n📍 Dimanche 6 décembre, 11h–19h30 : Marché de MoHoël, MoHo Caen, avec le tirage du concours en direct 🎁\n\nViens tester le jeu (et découvrir ce que tes potes pensent vraiment de toi 😏).\n\n#bayeux #caen #marchedenoel #jeudesociete #jeudambiance",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-09",
+      "type": "story",
+      "date": "2026-12-04T17:45",
+      "image": "2026-12-04/story-avent-j4.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-10",
+      "type": "story",
+      "date": "2026-12-05T11:45",
+      "image": "2026-12-05/story-bayeux-aujourdhui.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-11",
+      "type": "story",
+      "date": "2026-12-05T17:45",
+      "image": "2026-12-05/story-avent-j5.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-11b",
+      "type": "story",
+      "date": "2026-12-05T17:45",
+      "image": "2026-12-05/story-moho-demain.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-12",
+      "type": "story",
+      "date": "2026-12-06T11:45",
+      "image": "2026-12-06/story-moho-aujourdhui.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s49-13",
+      "type": "story",
+      "date": "2026-12-06T17:45",
+      "image": "2026-12-06/story-avent-j6.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    }
+  ]
+}
