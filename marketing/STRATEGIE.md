@@ -31,7 +31,7 @@ Horaires : midi (12h–13h) et soir (18h–20h30).
 4. **Rendez-vous** (15 %) : Leclerc Caen le 28/11, MoHo le 6/12, Bayeux le 5/12 si confirmé, nouveaux points de vente.
 
 ## Leviers de croissance
-- **Concours de Noël** : « Gagne le jeu : abonne-toi + like + identifie 2 amis ». Le levier n°1 pour les abonnés.
+- **Concours de Noël** : « Gagne le jeu : partage le post en story en identifiant @quiestleplusfrance » (pas de tag d'amis). Le levier n°1 pour les abonnés.
 - **Reels** : ce qui touche les non-abonnés. Formats : révélation de carte, réactions pendant une partie, « POV : ta pote découvre qu'elle est la plus… ».
 - **Collaborations** : comptes locaux (sorties à Caen, food, lifestyle normand, bars à jeux) et partenaires (MoHo, Espaces Culturels). On offre un jeu contre une story ou un post en collaboration.
 - **Contenu des clients** : pancartes à brandir sur les stands, à reposter en story.
