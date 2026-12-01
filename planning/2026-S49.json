@@ -30,8 +30,9 @@
       "date": "2026-12-01T11:45",
       "image": "2026-12-01/story-avent-j1.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "18041525384905296",
+      "publie_le": "2026-12-01T11:46"
     },
     {
       "id": "s49-04",
