@@ -68,8 +68,9 @@
       "date": "2026-12-03T11:45",
       "image": "2026-12-03/story-avent-j3.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "18116482297882500",
+      "publie_le": "2026-12-03T11:46"
     },
     {
       "id": "s49-07",
