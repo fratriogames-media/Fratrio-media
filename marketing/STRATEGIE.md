@@ -26,7 +26,7 @@ Horaires : midi (12h–13h) et soir (18h–20h30).
 
 ## Les 4 piliers de contenu
 1. **« Qui est le plus… ? »** (40 %) : une carte du jeu, et la légende pousse à identifier quelqu'un. C'est le moteur de portée.
-2. **L'idée cadeau** (25 %) : « À offrir à… », « Le cadeau pour ton Secret Santa », le lot de 2.
+2. **L'idée cadeau** (25 %) : « À offrir à… », « Le cadeau pour ton Secret Santa ».
 3. **Coulisses et vraie vie** (20 %) : préparation du stand, animations, parties en cours, cartons de jeux. Photos réelles de Tom.
 4. **Rendez-vous** (15 %) : Leclerc Caen le 28/11, MoHo le 6/12, Bayeux le 5/12 si confirmé, nouveaux points de vente.
 
