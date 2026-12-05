@@ -5,6 +5,16 @@
   "valide": true,
   "publications": [
     {
+      "id": "s50-17",
+      "type": "post",
+      "date": "2026-12-06T17:45",
+      "image": "2026-12-07/post-offre-noel.jpg",
+      "legende": "« Pas encore le Monopoly svp. » 😅\n\nCette année, c'est « Qui est le plus ? » qui anime le repas de Noël : une carte, une qualité ou un défaut, et toute la table vote 🎄\n\n🎁 15,90 € au lieu de 18,90 €, livraison offerte en point relais\n⏳ Jusqu'au 19 décembre seulement\n\n👉 Commande sur fratrio.fr (lien en bio)\n\n#jeudesociete #jeudambiance #ideecadeau #cadeaudenoel #noel #famille #secretsanta",
+      "statut": "a_publier",
+      "media_id": null,
+      "note": "Post de l'offre à booster (pub payante lancée par Tom dans l'appli Instagram)."
+    },
+    {
       "id": "s50-01",
       "type": "story",
       "date": "2026-12-07T11:45",
@@ -40,16 +50,6 @@
       "legende": null,
       "statut": "a_publier",
       "media_id": null
-    },
-    {
-      "id": "s50-17",
-      "type": "post",
-      "date": "2026-12-07T17:45",
-      "image": "2026-12-07/post-offre-noel.jpg",
-      "legende": "« Pas encore le Monopoly svp. » 😅\n\nCette année, c'est « Qui est le plus ? » qui anime le repas de Noël : une carte, une qualité ou un défaut, et toute la table vote 🎄\n\n🎁 15,90 € au lieu de 18,90 €, livraison offerte en point relais\n⏳ Jusqu'au 19 décembre seulement\n\n👉 Commande sur fratrio.fr (lien en bio)\n\n#jeudesociete #jeudambiance #ideecadeau #cadeaudenoel #noel #famille #secretsanta",
-      "statut": "a_publier",
-      "media_id": null,
-      "note": "Post de l'offre à booster (pub payante lancée par Tom dans l'appli Instagram)."
     },
     {
       "id": "s50-04",
