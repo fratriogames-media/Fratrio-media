@@ -1,0 +1,153 @@
+{
+  "semaine": "2026-S50",
+  "du": "2026-12-07",
+  "au": "2026-12-13",
+  "valide": true,
+  "publications": [
+    {
+      "id": "s50-01",
+      "type": "story",
+      "date": "2026-12-07T11:45",
+      "image": "2026-12-07/story-gagnant-concours.jpg",
+      "legende": null,
+      "statut": "a_completer",
+      "media_id": null,
+      "note": "Visuel déposé une fois le pseudo du gagnant connu (tirage du 6/12). Ne pas publier tant que statut = a_completer."
+    },
+    {
+      "id": "s50-02",
+      "type": "post",
+      "date": "2026-12-07T11:45",
+      "image": "2026-12-07/post-groupe-potes.jpg",
+      "legende": "Une carte tirée. Un débat qui continue sur le groupe. Une amitié en danger 😂\n\nEt dans ton groupe, qui est le plus mauvais conducteur ? Identifie-le (s'il a encore son permis) 👇\n\n#jeudesociete #jeudambiance #potes #ideecadeau #noel",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-03",
+      "type": "story",
+      "date": "2026-12-07T17:45",
+      "image": "2026-12-07/story-avent-j7.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-16",
+      "type": "story",
+      "date": "2026-12-07T17:45",
+      "image": "2026-12-07/story-offre-noel.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-04",
+      "type": "post",
+      "date": "2026-12-08T11:45",
+      "image": "2026-12-08/post-lendemain-partie.jpg",
+      "legende": "Une partie de « Qui est le plus ? », et ton téléphone le lendemain matin 📱💥\n\nOn ne sait pas qui a voté quoi. Mais tout le monde, lui, s'en souvient 😂\n\nTu y joues quand, toi ? 🎄 Offre de Noël : 15,90 € livraison offerte jusqu'au 19 déc. (lien en bio)\n\n#jeudesociete #jeudambiance #famille #soireejeux #ideecadeau #noel",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-05",
+      "type": "story",
+      "date": "2026-12-08T17:45",
+      "image": "2026-12-08/story-avent-j8.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-06",
+      "type": "post",
+      "date": "2026-12-09T11:45",
+      "image": "2026-12-09/post-groupe-famille.jpg",
+      "legende": "Chaque famille a son tonton Karim 😂 (et sa Tata Hafida)\n\nEnvoie ça dans le groupe de la tienne. On attend les départs 👀\n\n#jeudesociete #jeudambiance #famille #ideecadeau #noel",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-07",
+      "type": "story",
+      "date": "2026-12-09T17:45",
+      "image": "2026-12-09/story-avent-j9.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-09",
+      "type": "post",
+      "date": "2026-12-10T11:45",
+      "image": "2026-12-10/post-ce-que-tu-dis.jpg",
+      "legende": "Le dictionnaire officiel d'une partie de « Qui est le plus ? » 📖\n\nTu te reconnais dans laquelle ? Sois honnête 👇\n\n#jeudesociete #jeudambiance #potes #soireejeux #ideecadeau #noel",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-08",
+      "type": "story",
+      "date": "2026-12-10T17:45",
+      "image": "2026-12-10/story-avent-j10.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-10",
+      "type": "post",
+      "date": "2026-12-11T11:45",
+      "image": "2026-12-11/post-ou-le-trouver.jpg",
+      "legende": "Le cadeau à moins de 20 € qui fait parler toute la table 🎁\n\n📍 En magasin : Espace Culturel Leclerc de Caen et de Bayeux\n📦 En ligne : offre de Noël à 15,90 € au lieu de 18,90 €, livraison offerte en point relais, jusqu'au 19 décembre (lien en bio)\n\nEnregistre ce post pour le jour où tu n'as plus d'idée 🔖\n\n#jeudesociete #jeudambiance #ideecadeau #noel #caen #bayeux #secretsanta",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-11",
+      "type": "story",
+      "date": "2026-12-11T17:45",
+      "image": "2026-12-11/story-avent-j11.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-12",
+      "type": "post",
+      "date": "2026-12-12T11:45",
+      "image": "2026-12-12/post-groupe-coloc.jpg",
+      "legende": "La casserole va bien, merci de demander 🍝\n\nEnvoie ça à ton coloc. Il saura pourquoi.\n\n#jeudesociete #jeudambiance #coloc #potes #ideecadeau",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-13",
+      "type": "story",
+      "date": "2026-12-12T17:45",
+      "image": "2026-12-12/story-avent-j12.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-15",
+      "type": "post",
+      "date": "2026-12-13T11:45",
+      "image": "2026-12-13/post-avant-apres.jpg",
+      "legende": "Avant la partie : calme, unie, bienveillante.\nAprès 3 cartes : il est 2 h du matin et Mamie réclame une revanche 😂\n\nLe jeu qui met l'ambiance au repas de Noël et au Nouvel An 🎄 15,90 € livraison offerte jusqu'au 19 déc. (lien en bio)\n\n#jeudesociete #jeudambiance #famille #reveillon #nouvelan #ideecadeau",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s50-14",
+      "type": "story",
+      "date": "2026-12-13T17:45",
+      "image": "2026-12-13/story-avent-j13.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    }
+  ]
+}
