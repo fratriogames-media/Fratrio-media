@@ -108,8 +108,9 @@
       "date": "2026-12-05T11:45",
       "image": "2026-12-05/story-bayeux-aujourdhui.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "17973341915963332",
+      "publie_le": "2026-12-05T11:45"
     },
     {
       "id": "s49-11",
