@@ -148,8 +148,9 @@
       "date": "2026-12-06T17:45",
       "image": "2026-12-06/story-avent-j6.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "18001255695104671",
+      "publie_le": "2026-12-06T17:46:29+01:00"
     }
   ]
 }
