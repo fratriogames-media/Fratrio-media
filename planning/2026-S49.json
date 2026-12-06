@@ -138,8 +138,9 @@
       "date": "2026-12-06T11:45",
       "image": "2026-12-06/story-moho-aujourdhui.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "18491241772116355",
+      "publie_le": "2026-12-06T11:46"
     },
     {
       "id": "s49-13",
