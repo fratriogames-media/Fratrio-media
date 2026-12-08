@@ -71,8 +71,9 @@
       "date": "2026-12-08T17:45",
       "image": "2026-12-08/story-avent-j8.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "18132912418849832",
+      "publie_le": "2026-12-08T17:46"
     },
     {
       "id": "s50-06",
