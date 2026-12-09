@@ -91,8 +91,9 @@
       "date": "2026-12-09T17:45",
       "image": "2026-12-09/story-avent-j9.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "18137301577747764",
+      "publie_le": "2026-12-09T17:46"
     },
     {
       "id": "s50-18",
@@ -100,9 +101,10 @@
       "date": "2026-12-09T17:45",
       "image": "2026-12-09/post-offre-noel-cette-annee.jpg",
       "legende": "Au repas de Noël, cette année : moins de débat politique, plus de fous rires 😂\n\n« Qui est le plus ? » : une carte, toute la table vote, et chacun découvre ce que les autres pensent vraiment de lui 🎄\n\n🎁 15,90 € au lieu de 18,90 €, livraison offerte en point relais\n⏳ Jusqu'au 19 décembre seulement\n\n👉 Commande sur fratrio.fr (lien en bio)\n\n#jeudesociete #jeudambiance #ideecadeau #cadeaudenoel #noel #reveillon",
-      "statut": "a_publier",
-      "media_id": null,
-      "note": "2e pub à booster (test contre s50-17)."
+      "statut": "publie",
+      "media_id": "18244286299318390",
+      "note": "2e pub à booster (test contre s50-17).",
+      "publie_le": "2026-12-09T17:46"
     },
     {
       "id": "s50-09",
