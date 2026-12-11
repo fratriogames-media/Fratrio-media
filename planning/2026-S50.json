@@ -142,8 +142,9 @@
       "date": "2026-12-11T17:45",
       "image": "2026-12-11/post-ou-le-trouver.jpg",
       "legende": "Le cadeau à moins de 20 € qui fait parler toute la table 🎁\n\n📍 En magasin : Espace Culturel Leclerc de Caen et de Bayeux\n📦 En ligne : offre de Noël à 15,90 € au lieu de 18,90 €, livraison offerte en point relais, jusqu'au 19 décembre (lien en bio)\n\nEnregistre ce post pour le jour où tu n'as plus d'idée 🔖\n\n#jeudesociete #jeudambiance #ideecadeau #noel #caen #bayeux #secretsanta",
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "erreur",
+      "media_id": null,
+      "erreur": "Visuel 2026-12-11/post-ou-le-trouver.jpg introuvable (HTTP 404) — supprimé du dépôt le 10/12 (commit d8ef20a « supprimé à la demande de Tom »)"
     },
     {
       "id": "s50-11",
@@ -151,8 +152,9 @@
       "date": "2026-12-11T17:45",
       "image": "2026-12-11/story-avent-j11.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "17938928310420003",
+      "publie_le": "2026-12-11T17:46"
     },
     {
       "id": "s50-12",
