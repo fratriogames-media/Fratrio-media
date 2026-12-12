@@ -172,8 +172,9 @@
       "date": "2026-12-12T17:45",
       "image": "2026-12-12/story-avent-j12.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "18114192014627351",
+      "publie_le": "2026-12-12T17:46"
     },
     {
       "id": "s50-15",
