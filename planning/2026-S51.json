@@ -1,0 +1,144 @@
+{
+  "semaine": "2026-S51",
+  "du": "2026-12-14",
+  "au": "2026-12-20",
+  "valide": true,
+  "note": "Validée par Tom le 13/12. Post du dimanche 20 à créer le samedi 19 au soir.",
+  "publications": [
+    {
+      "id": "s51-01",
+      "type": "post",
+      "date": "2026-12-14T11:45",
+      "image": "2026-12-14/post-noel-2026-avec-sans.jpg",
+      "legende": "Noël 2026, deux versions possibles 👇\n\n🥶 Sans le jeu : « Alors, le travail ? », puis tout le monde regarde l'heure.\n🤣 Avec le jeu : Mamie forme des alliances et à 2 h personne ne veut partir.\n\nTu choisis lequel cette année ? Dis-le en commentaire 🎲\n\n🎁 15,90 € au lieu de 18,90 €, livraison offerte en point relais, jusqu'au 19 décembre (lien en bio)\n\n#jeudesociete #jeudambiance #ideecadeau #noel #reveillon #famille",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-02",
+      "type": "story",
+      "date": "2026-12-14T17:45",
+      "image": "2026-12-14/story-avent-j14.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-03",
+      "type": "post",
+      "date": "2026-12-15T11:45",
+      "image": "2026-12-15/post-secret-santa-bureau.jpg",
+      "legende": "Chaque bureau a son Bruno 😂 (et son échantillon de parfum déjà entamé)\n\nEnvoie ça au groupe du Secret Santa. Il se reconnaîtra 🎅\n\n#jeudesociete #jeudambiance #ideecadeau #noel #secretsanta #bureau #collegues",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-04",
+      "type": "story",
+      "date": "2026-12-15T17:45",
+      "image": "2026-12-15/story-avent-j15.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-05",
+      "type": "post",
+      "date": "2026-12-16T11:45",
+      "image": "2026-12-16/post-mois-de-naissance.jpg",
+      "legende": "Ton mois de naissance = ta carte au réveillon 🎄\n\nT'as quoi ? Et ton voisin de table ? Identifie-le en commentaire 👇\n\n#jeudesociete #jeudambiance #ideecadeau #noel #reveillon #famille",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-06",
+      "type": "story",
+      "date": "2026-12-16T17:45",
+      "image": "2026-12-16/story-avent-j16.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-07",
+      "type": "post",
+      "date": "2026-12-17T11:45",
+      "image": "2026-12-17/post-plus-que-3-jours.jpg",
+      "legende": "Qui est le plus retardataire ? ⏰ Celui qui commande le 19 à 23h58… puis panique.\n\nNe sois pas celui-là 😅 Plus que 3 jours pour avoir « Qui est le plus ? » à 15,90 €.\n\n🎁 15,90 € au lieu de 18,90 €, livraison offerte en point relais, jusqu'au 19 décembre (lien en bio)\n\n#jeudesociete #jeudambiance #ideecadeau #noel #cadeaudenoel",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-08",
+      "type": "story",
+      "date": "2026-12-17T17:45",
+      "image": "2026-12-17/story-avent-j17.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-09",
+      "type": "story",
+      "date": "2026-12-17T17:45",
+      "image": "2026-12-17/story-plus-que-3-jours.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-10",
+      "type": "post",
+      "date": "2026-12-18T11:45",
+      "image": "2026-12-18/post-groupe-cousins.jpg",
+      "legende": "Chaque famille a son Théo 😂 Celui à qui on ne confie plus le dessert.\n\nEnvoie ça au groupe des cousins. On attend les noms 👀\n\n#jeudesociete #jeudambiance #ideecadeau #noel #famille #cousins",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-11",
+      "type": "story",
+      "date": "2026-12-18T17:45",
+      "image": "2026-12-18/story-avent-j18.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-12",
+      "type": "post",
+      "date": "2026-12-19T11:45",
+      "image": "2026-12-19/post-dernier-jour.jpg",
+      "legende": "Qui est le plus malin ? 😎 Celui qui a eu le jeu à 15,90 €, livré gratuitement.\n\nSois celui-là : c'est le dernier jour de l'offre. Demain, retour à 18,90 €.\n\n👉 Lien en bio\n\n#jeudesociete #jeudambiance #ideecadeau #noel #cadeaudenoel",
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-13",
+      "type": "story",
+      "date": "2026-12-19T11:45",
+      "image": "2026-12-19/story-dernier-jour.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-14",
+      "type": "story",
+      "date": "2026-12-19T17:45",
+      "image": "2026-12-19/story-avent-j19.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    },
+    {
+      "id": "s51-15",
+      "type": "story",
+      "date": "2026-12-20T17:45",
+      "image": "2026-12-20/story-avent-j20.jpg",
+      "legende": null,
+      "statut": "a_publier",
+      "media_id": null
+    }
+  ]
+}
