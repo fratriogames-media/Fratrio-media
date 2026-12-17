@@ -81,8 +81,9 @@
       "date": "2026-12-17T17:45",
       "image": "2026-12-17/story-avent-j17.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "17975335619961120",
+      "publie_le": "2026-12-17T17:47"
     },
     {
       "id": "s51-09",
@@ -90,8 +91,9 @@
       "date": "2026-12-17T17:45",
       "image": "2026-12-17/story-plus-que-3-jours.jpg",
       "legende": null,
-      "statut": "a_publier",
-      "media_id": null
+      "statut": "publie",
+      "media_id": "17919314103666380",
+      "publie_le": "2026-12-17T17:47"
     },
     {
       "id": "s51-10",
